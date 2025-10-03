@@ -1,0 +1,4 @@
+Project OMG Documentation
+Version: 0.1
+Initial setup completed
+Date: 2025-10-03
